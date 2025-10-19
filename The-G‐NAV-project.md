@@ -55,5 +55,7 @@ Simple and intuitive timeline plot showing the most recent average climb and sin
 
 **Local aeronautical information**
 
+The system provides radio frequencies, QNH, a quick look altitude/FL conversion table and updated meteo based on regional METAR stations.
+
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Info.png" width="400">
 
