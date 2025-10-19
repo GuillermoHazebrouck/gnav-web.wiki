@@ -1,0 +1,59 @@
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/g-nav-logo-small.png" width="80">
+
+G-NAV is an **experimental** navigation and traffic awareness system for gliding that is feature-rich, computationally powerful and fully open source. The system is based on a web server <b>of your own</b> that provides a precompiled [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) with offline capability along with all of the necessary data through the internet.
+
+The G-NAV app provides all basic functions that you would expect from an advanced navigation tool:
+
+***
+
+**Moving map with geographic references:**
+
+Basic representation of the path, topography, airfields, ATC sectors, cities, rivers, railroads and place-marks.
+
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Navigation.png" width="400">
+
+
+***
+
+**Alerts**
+
+The system provides several kinds of visual and audible alerts.
+* _ATC sector incursion/excursion_: easly turn ATC sectors on/off and setup visual and audible alerts for when entering, leaving or in both cases. You can do this directly on the main screen by touching the screen. The app will not storm you with sounds. For horizontal transgression, it will play the sounds within the first 150m outside of the area.
+* _Critical range_: a sound is played when the home waypoint goes under the safety altitude for the given position, MC, wind and glider performance.
+* _Sink stronger than expected_: when diving straight, a sound is played if the meassured sink is stronger than the given MC value.
+* _100m climb detection_: a sound is played when 100m AGL are reached.
+
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Sector_Alerts.png" width="400">
+
+***
+
+**Omnidirectional range plot**
+
+Real time plot of the range ahead or within a local cone, taking into account the position, altitude, topography, wind, expected average sink and aircraft performance. The local cone can be easly set to either 10:1 or to the optimal for the expected sink (MC value).
+
+***
+
+**Glider performance setup**
+
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Aircraft.png" width="400">
+
+***
+
+**Navigation planning and follow-up**
+
+Simple and intuitive definition and follow-up of waypoint based routes, along with estimations of flight performance, required altitude and optimal speed.
+
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Route_Editor.png" width="400">
+
+***
+
+**Flight register**
+
+Simple and intuitive timeline plot showing the most recent average climb and sink speeds during circling and dives.
+
+***
+
+**Local aeronautical information**
+
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Info.png" width="400">
+
