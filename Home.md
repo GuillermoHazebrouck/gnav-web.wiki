@@ -63,7 +63,7 @@ The system provides radio frequencies, QNH, a quick look altitude/FL conversion 
 
 ***
 
-**User tracking and integration with OGN*"
+**User tracking and integration with OGN**
 
 Users can request the traffic surrounding the home waypoint or current position. When doing so, the system can be configured to record registered users.
 
