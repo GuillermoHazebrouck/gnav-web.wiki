@@ -8,7 +8,7 @@ The G-NAV app provides all basic functions that you would expect from an advance
 
 **Moving map with geographic references:**
 
-Basic representation of the path, topography, airfields, ATC sectors, cities, rivers, railroads and place-marks.
+Simplified representation of the path, topography, airfields, ATC sectors, cities, rivers, railroads and place-marks.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Navigation.png" width="400">
 
@@ -18,9 +18,9 @@ Basic representation of the path, topography, airfields, ATC sectors, cities, ri
 **Alerts**
 
 The system provides several kinds of visual and audible alerts.
-* _ATC sector incursion/excursion_: easly turn ATC sectors on/off and setup visual and audible alerts for when entering, leaving or in both cases. You can do this directly on the main screen by touching the screen. The app will not storm you with sounds. For horizontal transgression, it will play the sounds within the first 150m outside of the area.
-* _Critical range_: a sound is played when the home waypoint goes under the safety altitude for the given position, MC, wind and glider performance.
-* _Sink stronger than expected_: when diving straight, a sound is played if the meassured sink is stronger than the given MC value.
+* _ATC sector incursion/excursion_: turn ATC sectors on/off and setup visual and audible alerts for when entering, leaving or in both cases. You can do this directly on the main screen by touching the screen.
+* _Critical range_: a sound is played when the home waypoint goes under the safety altitude for the given position, M/C, wind and glider performance.
+* _Sink stronger than expected_: when diving straight, a sound is played if the measured sink is stronger than the given M/C value.
 * _100m climb detection_: a sound is played when 100m AGL are reached.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Sector_Alerts.png" width="400">
@@ -29,11 +29,13 @@ The system provides several kinds of visual and audible alerts.
 
 **Omnidirectional range plot**
 
-Real time plot of the range ahead or within a local cone, taking into account the position, altitude, topography, wind, expected average sink and aircraft performance. The local cone can be easly set to either 10:1 or to the optimal for the expected sink (MC value).
+Real time plot of the range ahead or within a local cone, taking into account the position, altitude, topography, wind, expected average sink and aircraft performance. The local cone can be easily set to either 10:1 or to the optimal for the expected sink (M/C value).
 
 ***
 
 **Glider performance setup**
+
+The system uses a third degree polynomial to approach the clean polar curve, and a second degree polynomial for a rough polar curve. Intermediate states can be selected by moving a slider.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Aircraft.png" width="400">
 
@@ -41,7 +43,7 @@ Real time plot of the range ahead or within a local cone, taking into account th
 
 **Navigation planning and follow-up**
 
-Simple and intuitive definition and follow-up of waypoint based routes, along with estimations of flight performance, required altitude and optimal speed.
+Definition and follow-up of waypoint based routes, along with estimations of flight performance, required altitude and optimal speed.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Route_Editor.png" width="400">
 
@@ -49,7 +51,7 @@ Simple and intuitive definition and follow-up of waypoint based routes, along wi
 
 **Flight register**
 
-Simple and intuitive timeline plot showing the most recent average climb and sink speeds during circling and dives.
+Timeline plot showing the most recent average climb and sink speeds during circling and dives.
 
 ***
 
@@ -59,3 +61,10 @@ The system provides radio frequencies, QNH, a quick look altitude/FL conversion 
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Info.png" width="400">
 
+***
+
+**User tracking and integration with OGN*"
+
+Users can request the traffic surrounding the home waypoint or current position. When doing so, the system can be configured to record registered users.
+
+Tha traffic is taken from OGN and enriched with users data.
