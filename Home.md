@@ -70,3 +70,11 @@ Users can request real time traffic surrounding the home waypoint or the current
 Tha traffic is mainly taken from OGN and is enriched with user tracks.
 
 All users can define a custom signature to be recognized by the others.
+
+***
+
+**Simplified user interface**
+
+The graphical interface has a fixed portrait format and the data is always located at the same place. There is a very limited number of sub pages and there is always a button to go straight back to the main navigation page.
+
+Because of the vector based graphic system, the application adapts to a wide range of aspect ratios without changing the position of the elements and without compromising the visibility of the data.
