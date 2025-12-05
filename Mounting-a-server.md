@@ -1,4 +1,4 @@
-The system has been designed so that any club can mount and manage their own server covering their region.
+The system has been designed so that any club can mount and manage their own server covering their local region. In the current version, G-NAV is meant to cover a limited geographical area, not the whole earth. The datasets should therefore be centered on your intended home position. This limitation makes the app very simple, lightweight and performant.
 
 **Hardware and operating system requirements**
 
@@ -17,3 +17,13 @@ The internet service provider will also guide you in the creation of the necessa
 **Software requirements**
 
 To run the G-NAV sever, you will need at least the gnatcoll and gnutls libraries. It is however recommended to install the full Ada development Toolchain, including gnatmake, gprbuild and gnatcoll. By having all this, you can easily recompile the full server.
+
+In Debian, for instance, you can install the server compiling toolchain by running the next commands:
+```
+sudo apt install gnutls
+sudo apt install gnat gprbuild gnatcoll
+```
+Then you go to the server directory *gnav-web/gnav-server/* and build the server project using gprbuild:
+```
+gprbuild gnav_server.gpr
+```
