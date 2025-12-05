@@ -69,7 +69,7 @@ Users can request real time traffic surrounding the home waypoint or the current
 
 Tha traffic is mainly taken from OGN and is enriched with user tracks.
 
-All users can define a custom signature to be recognized by the others.
+All users can define a custom signature (two letters) to be recognized by the others.
 
 ***
 
