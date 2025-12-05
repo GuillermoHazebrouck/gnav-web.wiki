@@ -12,7 +12,6 @@ Simplified representation of the path, topography, airfields, ATC sectors, citie
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Navigation.png" width="400">
 
-
 ***
 
 **Alerts**
@@ -78,3 +77,9 @@ All users can define a custom signature (two letters) to be recognized by the ot
 The graphical interface has a fixed portrait format and the data is always located at the same place. There is a very limited number of sub pages and there is always a button to go straight back to the main navigation page.
 
 Because of the vector based graphic system, the application adapts to a wide range of aspect ratios without changing the position of the elements and without compromising the visibility of the data.
+
+***
+
+**Simulation mode**
+
+You can run a simulation mode to learn using the navigation and range functions of the app, as well as to gain some valuable insight in how the wind can affect your range. In this mode you can control the direction of the glider using the direction widget at the right side of the screen. Thermals are indicated by triangles in the map. You can turn under the thermals to find the best climb. Note that the APRS function is completely disabled in this mode.
