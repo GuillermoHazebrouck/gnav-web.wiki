@@ -1,6 +1,7 @@
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/g-nav-logo-small.png" width="80">
 
 G-NAV is an **experimental** navigation and traffic awareness system for gliding that is feature-rich, computationally powerful and fully open source. The system is based on a web server <b>of your own</b> that provides a precompiled [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) with offline capability along with all of the necessary data through the internet.
+G-NAV is designed to stay as simple as possible by skipping complex customizations and super advanced features and by focusing on the most basic functionality that can be provided around the GPS sensor and mobile communication data.
 
 The G-NAV app provides all basic functions that you would expect from an advanced navigation tool:
 
@@ -34,7 +35,7 @@ Real time plot of the range ahead or within a local cone, taking into account th
 
 **Glider performance setup**
 
-The system uses a third degree polynomial to approach the clean polar curve, and a second degree polynomial for a rough polar curve. Intermediate states can be selected by moving a slider.
+The system uses a fourth degree polynomial to approach the clean polar curve, and a second degree polynomial for a rough polar curve. Intermediate states can be selected by moving a slider.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Aircraft.png" width="400">
 
