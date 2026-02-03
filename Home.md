@@ -18,8 +18,8 @@ Simplified representation of the path, topography, airfields, ATC sectors, citie
 
 The system provides several kinds of visual and audible alerts.
 * _ATC sector incursion/excursion_: turn ATC sectors on/off and setup visual and audible alerts for when entering, leaving or in both cases. You can do this directly on the main screen by touching the screen.
-* _Critical range_: a sound is played when the home waypoint goes under the safety altitude for the given position, M/C, wind and glider performance.
-* _Sink stronger than expected_: when diving straight, a sound is played if the measured sink is stronger than the given M/C value.
+* _Critical range_: a sound is played when the home waypoint goes under the safety altitude for the given position and configured conditions (sink, wind and glider performance).
+* _Critical slope_: when diving straight, a sound is played if the measured average slope is steeper than the one expected for the configured conditions.
 * _100m climb detection_: a sound is played when 100m AGL are reached.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Sector_Alerts.png" width="400">
