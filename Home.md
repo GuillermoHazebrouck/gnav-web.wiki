@@ -39,6 +39,8 @@ The program does not allow automatic M/C setup. Instead (since version 6A), the 
 
 The system uses a fourth degree polynomial to approach the clean polar curve, and a second degree polynomial for a rough polar curve. Intermediate states can be selected by moving a slider.
 
+The slider combines the clean skin drag polar with a rough skin drag polar, while it keeps the induced drag unaffected. At the bottom of the green area, the drag is on 100% clean, and at the top of the red area it is 100% rough.
+
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Aircraft.png" width="400">
 
 ***
