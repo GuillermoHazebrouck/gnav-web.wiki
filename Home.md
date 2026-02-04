@@ -31,6 +31,8 @@ The system provides several kinds of visual and audible alerts.
 
 Real time plot of the range ahead or within a local cone, taking into account the position, altitude, topography, wind, expected average sink and aircraft performance. The local cone can be easily set to either 10:1 or to the optimal for the expected sink (M/C value).
 
+The program does not allow automatic M/C setup. Instead (since version 6A), the average slope measured during straight flight is represented as a fraction of the expected slope on a graphical bar. This gives an indication of how much bigger or smaller the range area and necessary descent would be under the measured conditions.
+
 ***
 
 **Glider performance setup**
