@@ -71,9 +71,9 @@ The system provides radio frequencies, QNH, a quick look altitude/FL conversion 
 
 **User tracking and integration with OGN**
 
-Users can request real time traffic surrounding the home waypoint or the current position. When doing so, the system can be configured to record registered users.
+Users can request real time traffic surrounding the home waypoint or the current position. When doing so, the system can be configured to record the messages from registered users at server side.
 
-Tha traffic is mainly taken from OGN and is enriched with user tracks.
+The traffic is mainly taken from OGN and is enriched with G-NAV users data. Request answers are carefully manufactured by the server for each user, which checks data consistency and provides only the surrounding tracks in a compact binary format that the app is able to parse very quickly. This reduces transferring delays.
 
 All users can define a custom signature (two letters) to be recognized by the others.
 
