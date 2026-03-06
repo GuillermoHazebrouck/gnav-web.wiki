@@ -63,7 +63,7 @@ Timeline plot showing the most recent average climb and sink speeds during circl
 
 **Local aeronautical information**
 
-The system provides radio frequencies, QNH, a quick look altitude/FL conversion table and updated meteo based on regional METAR stations.
+The system provides radio frequencies, QNH, a quick look altitude/FL conversion table and updated meteo based on regional METAR stations. The server maintains the stations data updated and indicates the clients via the data when the next update should be available (for a new polling).
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Info.png" width="400">
 
