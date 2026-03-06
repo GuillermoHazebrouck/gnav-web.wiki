@@ -11,7 +11,7 @@ The G-NAV app provides all basic functions that you would expect from an advance
 
 Simplified representation of the path, topography, airfields, ATC sectors, cities, rivers, railroads and place-marks.
 
-<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Navigation.png" width="400">
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Map.png" width="400">
 
 ***
 
@@ -23,7 +23,7 @@ The system provides several kinds of visual and audible alerts.
 * _Critical slope_: when diving straight, a sound is played if the measured average slope is steeper than the one expected for the configured conditions.
 * _100m climb detection_: a sound is played when 100m AGL are reached.
 
-<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Sector_Alerts.png" width="400">
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Sector_Alerts.png" width="400">
 
 ***
 
@@ -33,6 +33,8 @@ Real time plot of the range ahead or within a local cone, taking into account th
 
 The program does not allow automatic M/C setup. Instead (since version 6A), the average slope measured during straight flight is represented as a fraction of the expected slope on a graphical bar. This gives an indication of how much bigger or smaller the range area and necessary descent would be under the measured conditions.
 
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Range.png" width="400">
+
 ***
 
 **Glider performance setup**
@@ -41,7 +43,7 @@ The system uses a fourth degree polynomial to approach the clean polar curve, an
 
 The slider combines the clean skin drag polar with a rough skin drag polar, while it keeps the induced drag unaffected. At the bottom of the green area, the drag is on 100% clean, and at the top of the red area it is 100% rough.
 
-<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Aircraft.png" width="400">
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Aircraft.png" width="400">
 
 ***
 
@@ -49,7 +51,7 @@ The slider combines the clean skin drag polar with a rough skin drag polar, whil
 
 Definition and follow-up of waypoint based routes, along with estimations of flight performance, required altitude and optimal speed.
 
-<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Route_Editor.png" width="400">
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Route_Editor.png" width="400">
 
 ***
 
@@ -63,7 +65,7 @@ Timeline plot showing the most recent average climb and sink speeds during circl
 
 The system provides radio frequencies, QNH, a quick look altitude/FL conversion table and updated meteo based on regional METAR stations.
 
-<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V5B/screenshots/V5B_Info.png" width="400">
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Info.png" width="400">
 
 ***
 
@@ -74,6 +76,8 @@ Users can request real time traffic surrounding the home waypoint or the current
 Tha traffic is mainly taken from OGN and is enriched with user tracks.
 
 All users can define a custom signature (two letters) to be recognized by the others.
+
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Traffic.png" width="400">
 
 ***
 
