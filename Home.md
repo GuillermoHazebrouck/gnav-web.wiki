@@ -1,6 +1,6 @@
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/g-nav-logo-small.png" width="80">
 
-G-NAV is an **experimental** navigation and traffic awareness system for gliding that is feature-rich, computationally powerful and fully open source. The system is based on a web server <b>of your own</b> that provides a precompiled [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) with offline capability along with all of the necessary data through the internet.
+G-NAV is an **experimental** navigation and traffic awareness system for gliding that computationally powerful and fully open source, while easy to use and feature reach. The system is based on a web server <b>of your own</b> that provides a precompiled [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) with offline capability along with all of the necessary data through the internet.
 G-NAV is designed to stay as simple as possible by skipping complex customizations and super advanced features and by focusing on the most basic functionality that can be provided around the GPS sensor and mobile communication data.
 
 The G-NAV app provides all basic functions that you would expect from an advanced navigation tool:
@@ -53,11 +53,14 @@ Definition and follow-up of waypoint based routes, along with estimations of fli
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Route_Editor.png" width="400">
 
+<img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Strips.png" width="400">
+
+
 ***
 
 **Flight register**
 
-Timeline plot showing the most recent average climb and sink speeds during circling and dives.
+The app provides a timeline plot showing the most recent average climb and sink speeds during circling and dives.
 
 ***
 
@@ -69,13 +72,15 @@ The system provides radio frequencies, QNH, a quick look altitude/FL conversion 
 
 ***
 
-**User tracking and integration with OGN**
+**Idependent tracking and integration with OGN**
 
 Users can request real time traffic surrounding the home waypoint or the current position. When doing so, the system can be configured to record the messages from registered users at server side.
 
-The traffic is mainly taken from OGN and is enriched with G-NAV users data. Request answers are carefully manufactured by the server for each user. The server checks for data consistency and provides only the surrounding tracks in a compact binary format that the app is able to parse very quickly. This reduces transferring delays and protects the client from parsing errors.
+The traffic is mainly taken from OGN and it is enriched (fused) with G-NAV users data. Both sources work independently on a single track data stack, making of system an independent/redundant layer on top of your glider's FLARM. With G-NAV, if your FLARM fails, you still can get surrounding tracks via the 4/5G mobile network, provided that there are still a mobile data and OGN reception points within reach. Moreover, if the region where you are flying has no OGN reception points, with G-NAV you can still see other G-NAV users via the mobile network. This can make the system very useful in such places.
 
-All users can define a custom signature (two letters) to be recognized by the others.
+Request answers are carefully manufactured by the server for each user. The server checks for data consistency of all received tracks (discarding inconsistent data) and it provides only the surrounding tracks. The data is packed in a compact binary format that the app is able to parse very quickly. This is also done to reduce transferring delays and to protect the client from parsing errors.
+
+Finally, all users can define a custom signature (two alphanumeric characters) at any time to be recognized by the others. To protect privacy, we don't publish pilot names.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Traffic.png" width="400">
 
