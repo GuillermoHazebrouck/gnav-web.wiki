@@ -1,4 +1,4 @@
-The system has been designed so that any club can mount and manage their own server covering their local region. In the current version, G-NAV is meant to cover a limited geographical area, not the whole earth. The datasets should therefore be centered on your intended home position. This limitation comes at some cost, but it makes the app very simple, lightweight and performant. If you need to cover a very large region, you need to define split it in more than one server.
+The system has been designed so that any club can mount and manage their own server covering their local region. In the current version, G-NAV is meant to cover a limited geographical area, not the whole earth. The datasets should therefore be centered on your intended home position. This limitation comes at some cost, but it makes the app very simple, lightweight and performant. If you need to cover a very large region, you need to split it in more than one server.
 
 **Hardware and operating system requirements**
 
