@@ -76,7 +76,10 @@ The system provides radio frequencies, QNH, a quick look altitude/FL conversion 
 
 Users can request real time traffic surrounding the home waypoint or the current position. When doing so, the system can be configured to record the messages from registered users at server side.
 
-The traffic is mainly taken from OGN and it is enriched (fused) with G-NAV users data. Both sources work independently on a single track data stack, making of system an independent/redundant layer on top of your glider's FLARM. With G-NAV, if your FLARM fails, you still can get surrounding tracks via the 4/5G mobile network, provided that there are still a mobile data and OGN reception points within reach. Moreover, if the region where you are flying has no OGN reception points, with G-NAV you can still see other G-NAV users via the mobile network. This can make the system very useful in such places.
+The traffic is mainly taken from OGN and it is enriched (fused) with G-NAV users data. Both sources work independently on a single track data stack, making of the system an independent/redundant layer on top of the glider's FLARM.
+
+-Redundancy: if your FLARM fails, G-NAV can still can get surrounding tracks via the 4/5G mobile network, provided that there are still a mobile data and OGN reception points within reach. 
+-Independence: if the region where you are flying has no OGN reception points, with G-NAV you can still see other G-NAV users via the mobile network. This can make the system very useful in such places.
 
 Request answers are carefully manufactured by the server for each user. The server checks for data consistency of all received tracks (discarding inconsistent data) and it provides only the surrounding tracks. The data is packed in a compact binary format that the app is able to parse very quickly. This is also done to reduce transferring delays and to protect the client from parsing errors.
 
