@@ -72,7 +72,7 @@ The system provides radio frequencies, QNH, a quick look altitude/FL conversion 
 
 ***
 
-**Idependent tracking and integration with OGN**
+**Electronic conspicuity: independent tracking and integration with OGN**
 
 Users can request real time traffic surrounding the home waypoint or the current position. When doing so, the system can be configured to record the messages from registered users at server side.
 
