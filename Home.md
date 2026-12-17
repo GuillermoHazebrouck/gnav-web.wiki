@@ -1,6 +1,6 @@
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/g-nav-logo-small.png" width="80">
 
-G-NAV is an **experimental** navigation and traffic awareness system for gliding that computationally powerful and fully open source, while easy to use and feature reach. The system is based on a web server <b>of your own</b> that provides a precompiled [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) with offline capability along with all of the necessary data through the internet.
+G-NAV is an **experimental** tactical navigation and situational awareness system for gliding. The system is based on a web server <b>of your own</b> that provides a precompiled [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) with offline capability along with all of the necessary data through the internet.
 G-NAV is designed to stay as simple as possible by skipping complex customizations and super advanced features and by focusing on the most basic functionality that can be provided around the GPS sensor and mobile communication data.
 
 The G-NAV app provides all basic functions that you would expect from an advanced navigation tool:
