@@ -2,6 +2,7 @@
 
 G-NAV is an **experimental** tactical navigation and situational awareness system for gliding. The system is based on a web server <b>of your own</b> that provides a precompiled [progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) with offline capability along with all of the necessary data through the internet.
 G-NAV is designed to stay as simple as possible by skipping complex customizations and super advanced features and by focusing on the most basic functionality that can be provided around the GPS sensor and mobile communication data.
+Version 6A of the system is now considered stable, with no crashes or malfunctions observed on the main web browsers tested (Chrome, Firefox and Safari).
 
 The G-NAV app provides all basic functions that you would expect from an advanced navigation tool:
 
