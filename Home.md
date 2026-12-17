@@ -81,9 +81,9 @@ The traffic is mainly taken from OGN and it is enriched (fused) with G-NAV users
 - Redundancy: if your FLARM fails, G-NAV can still get surrounding tracks independently via the 4/5G mobile (or satellite) network, provided that there are still a mobile data and OGN reception points within reach. 
 - Independence: if the region where you are flying has no OGN reception points, with G-NAV you can still see other G-NAV users via the mobile network. This can be helpful in such places.
 
-Request answers are carefully manufactured by the server for each user. The server checks for data consistency of all received tracks (discarding inconsistent data) and it provides only the surrounding tracks. The data is packed in a compact binary format that the app is able to parse very quickly. This is also done to reduce transferring delays and to protect the client from parsing errors.
+The answer to each traffic request is carefully manufactured by the server for each user. The server checks for data consistency of all received tracks (discarding inconsistent data) and it provides only the surrounding tracks. The data is packed in a compact binary format that the app is able to parse very quickly. This is also done to reduce transferring delays and to protect the client from parsing errors.
 
-Finally, all users can define a custom signature (two alphanumeric characters) at any time to be recognized by the others. To protect privacy, we don't publish pilot names.
+Finally, all users can define a custom signature (two alphanumeric characters) at any time to be recognized by the others. To protect privacy and to keep the screen as clean as possible with more relevan information, we don't publish pilot names.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Traffic.png" width="400">
 
