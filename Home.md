@@ -83,7 +83,7 @@ The traffic is mainly taken from OGN and it is enriched (fused) with G-NAV users
 
 The answer to each traffic request is carefully manufactured by the server for each user. The server checks for data consistency of all received tracks (discarding inconsistent data) and it provides only the surrounding tracks. The data is packed in a compact binary format that the app is able to parse very quickly. This is also done to reduce transferring delays and to protect the client from parsing errors.
 
-Finally, all users can define a custom signature (two alphanumeric characters) at any time to be recognized by the others. To protect privacy and to keep the screen as clean as possible with more relevan information, we don't publish pilot names.
+Finally, all users can define a custom signature (two alphanumeric characters) at any time to be recognized by the others. To protect privacy and to keep the screen as clean as possible with more relevant information, we don't publish pilot names.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Traffic.png" width="400">
 
@@ -94,6 +94,8 @@ Finally, all users can define a custom signature (two alphanumeric characters) a
 The graphical interface has a fixed portrait format and the data is always located at the same place. There is a very limited number of sub pages and there is always a button to go straight back to the main navigation page.
 
 Because of the vector based graphic system, the application adapts to a wide range of aspect ratios without changing the position of the elements and without compromising the visibility of the data.
+
+Colors are fixed with the idea of keeping consitency of meanings, but of course they can be adapted via the client source code and then recompiling the client WASM module.
 
 ***
 
