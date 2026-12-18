@@ -10,7 +10,7 @@ The G-NAV app provides all basic functions that you would expect from an advance
 
 **Moving map with geographic references:**
 
-Simplified representation of the path, topography, airfields, ATC sectors, cities, rivers, railroads and place-marks.
+Simplified representation of the path, topography, airfields, ATC sectors, cities, rivers, railroads and place-marks. Part of this information can be imported from OpenAir and Shape files.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Map.png" width="400">
 
@@ -45,6 +45,8 @@ The system uses a fourth degree polynomial to approach the clean polar curve, an
 The slider combines the clean skin drag polar with a rough skin drag polar, while it keeps the induced drag unaffected. At the bottom of the green area, the drag is on 100% clean, and at the top of the red area it is 100% rough.
 
 <img src="https://github.com/GuillermoHazebrouck/gnav-web/blob/main/docs/V6A/screenshots/V6A_Aircraft.png" width="400">
+
+The project provides scripts to process the glider polars curves and to generate the glider data files.
 
 ***
 
